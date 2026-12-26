@@ -117,7 +117,7 @@ ultrasonic/
 
 ## Author
 
-**Sai Katta**  
+**SaiReshmi Katta**  
 Electronics and Communication Engineering  
 GitHub: [KattaSaiReshmi](https://github.com/KattaSaiReshmi)
 
